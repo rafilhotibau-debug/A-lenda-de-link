@@ -1,0 +1,6 @@
+{
+  "name": "Lenda de Hyrule: Ecos da Ocarina",
+  "description": "Jogo de ação e aventura em 3D inspirado no remake de Ocarina of Time, com exploração, combate com espada e escudo, Mira-Z e Ocarina interativa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
